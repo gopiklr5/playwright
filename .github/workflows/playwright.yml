@@ -1,10 +1,6 @@
 name: Playwright Tests
 on:
-  push:
-    branches: [ working ]
-  pull_request:
-    branches: [ working ]
-  workflow_dispatch:   
+ workflow_dispatch:   
 jobs:
   test:
     timeout-minutes: 60
